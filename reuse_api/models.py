@@ -138,7 +138,7 @@ class Repository(db.Model):
         return [r for r in cls.all_projects() if r["status"] == repo_status]
 
     # we need it to be this long
-    def update(  # noqa: PLR0913
+    def update(  # noqa: PLR0913, PLR0917
         self,
         url: str,
         hash: str,
